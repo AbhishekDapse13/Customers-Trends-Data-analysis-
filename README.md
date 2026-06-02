@@ -14,9 +14,7 @@
 ## 🛠️ How to Use This Project
 
 1. **Clone the repository**
-   ```bash
- 
-   ```
+
 2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
 
     This file contains:
